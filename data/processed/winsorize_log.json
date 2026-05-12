@@ -1,0 +1,42 @@
+{
+  "historical_acceptance_rate": {
+    "lower": -2.7996465767705536,
+    "upper": 2.9001949812555616,
+    "rows_capped": 0
+  },
+  "peak_hour_acceptance_rate": {
+    "lower": -2.83896267611994,
+    "upper": 2.899292182649824,
+    "rows_capped": 0
+  },
+  "off_peak_acceptance_rate": {
+    "lower": -2.8044071035517946,
+    "upper": 2.8246765072781947,
+    "rows_capped": 0
+  },
+  "rain_acceptance_rate": {
+    "lower": -2.6970980432446856,
+    "upper": 2.744693599569641,
+    "rows_capped": 0
+  },
+  "avg_accepted_distance_km": {
+    "lower": -2.8488287566538046,
+    "upper": 2.801643448802494,
+    "rows_capped": 110
+  },
+  "avg_daily_hours_active": {
+    "lower": -2.9119480422926065,
+    "upper": 2.8676389319025004,
+    "rows_capped": 49
+  },
+  "avg_rating": {
+    "lower": -2.8123631684981496,
+    "upper": 2.801761955750812,
+    "rows_capped": 0
+  },
+  "total_offers_received": {
+    "lower": -2.973898298999913,
+    "upper": 2.944323372499755,
+    "rows_capped": 119
+  }
+}
